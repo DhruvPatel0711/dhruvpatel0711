@@ -1,31 +1,27 @@
 
-<!-- ===================== HERO ===================== -->
+<!-- ===================== INTRO ===================== -->
 
 <h1 align="center">Hey, I'm Dhruv Patel 👋</h1>
 
 <h3 align="center">
-  Full-Stack Developer · AI/ML Explorer · Builder
+  Full-Stack Developer · AI/ML Explorer · Problem Solver
 </h3>
 
 <p align="center">
-  <a href="https://dhruvpatel0711.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/dhruvpatel0711/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:dhruvpatel1107@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <a href="https://dhruvpatel0711.vercel.app">Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/dhruvpatel0711/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:dhruvpatel1107@gmail.com">Email</a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+things+that+solve+real+problems;Exploring+AI%2C+RAG+%26+Agentic+Systems;Turning+ideas+into+working+software" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+things+that+solve+real+problems;Exploring+AI%2C+RAG+%26+Agentic+Systems;Turning+ideas+into+working+software" alt="Developer introduction" />
 </p>
 
 ---
 
-<!-- ===================== INTRODUCTION ===================== -->
+<!-- ===================== ABOUT ===================== -->
 
 ## `$ whoami`
 
@@ -33,12 +29,13 @@ I'm a developer who enjoys understanding how things work and turning ideas into 
 
 My journey started with web development and gradually expanded into backend engineering, machine learning, and AI-powered applications.
 
-I'm particularly interested in the intersection of **software engineering and artificial intelligence** — building systems that don't just work, but solve meaningful problems.
+I'm particularly interested in the intersection of **software engineering and artificial intelligence** — building systems that are useful, practical, and thoughtfully engineered.
 
-- 🔭 Currently exploring **RAG, Agentic AI and intelligent applications**.
-- 💻 Building with **Python, FastAPI, React and JavaScript**.
-- 🧠 Learning through experimentation, implementation and real-world projects.
-- ⚡ Interested in automation, developer tools and practical AI applications.
+- 💻 Building applications with Python, FastAPI, React and JavaScript.
+- 🤖 Exploring Machine Learning, RAG and Agentic AI.
+- ⚙️ Interested in backend systems, APIs and automation.
+- 🧠 Learning through experimentation and hands-on projects.
+- 🚀 Always curious about what can be built next.
 
 ---
 
@@ -46,34 +43,34 @@ I'm particularly interested in the intersection of **software engineering and ar
 
 ## `$ tech-stack`
 
-### Languages
+### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,java,cpp" />
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,java,cpp" alt="Programming Languages" />
 </p>
 
-### Frontend
+### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap,vite" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap,vite" alt="Frontend Technologies" />
 </p>
 
 ### Backend & Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,mongodb,mysql,sqlite,redis" />
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,mongodb,mysql,sqlite,redis" alt="Backend and Database Technologies" />
 </p>
 
-### AI / Machine Learning
+### Machine Learning
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow,pytorch" />
+  <img src="https://skillicons.dev/icons?i=python,sklearn" alt="Machine Learning Tools" />
 </p>
 
-### Tools & Development
+### Developer Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma,vscode,linux" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma,vscode" alt="Developer Tools" />
 </p>
 
 ---
@@ -82,59 +79,55 @@ I'm particularly interested in the intersection of **software engineering and ar
 
 ## `$ ls ./projects`
 
-### 01. Visual Learning Engine
+### 01 / Visual Learning Engine
 
-An AI-powered learning platform exploring interactive explanations, visual learning experiences and intelligent tutoring.
+An AI-powered learning platform focused on making complex concepts easier to understand through interactive visual explanations and intelligent tutoring.
 
-**Focus:** Agentic AI · RAG · FastAPI · React · Interactive Learning
+**Exploring:** RAG · Agentic AI · FastAPI · React · Interactive Learning
 
-### 02. Application Inventory Form
+### 02 / Application Inventory Form
 
-A full-stack application focused on structured inventory management, authentication and backend API development.
+A full-stack application designed to manage application inventory through structured forms, authentication and backend APIs.
 
-**Focus:** FastAPI · React · PostgreSQL · SQLAlchemy · JWT Authentication
+**Built with:** FastAPI · React · PostgreSQL · SQLAlchemy
 
-### 03. Commit Quality & Fix-Risk Predictor
+### 03 / Commit Quality & Fix-Risk Predictor
 
-A machine learning project that explores identifying potentially risky software commits through engineered commit features.
+A machine learning project that explores identifying potentially risky software commits using engineered commit features.
 
-**Focus:** Python · Machine Learning · Scikit-learn · Classification
+**Focus:** Python · Scikit-learn · Feature Engineering · Classification
 
 ---
 
-<!-- ===================== GITHUB ACTIVITY ===================== -->
+<!-- ===================== GITHUB ===================== -->
 
 ## `$ git status`
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dhruvpatel0711&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=dhruvpatel0711&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+  <img
+    src="https://streak-stats.demolab.com/?user=dhruvpatel0711&theme=github-dark-blue&hide_border=true"
+    alt="GitHub Contribution Streak"
+  />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvpatel0711&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dhruvpatel0711&theme=github-compact&hide_border=true" alt="Contribution Graph" width="100%" />
+  <a href="https://github.com/dhruvpatel0711?tab=repositories">
+    Explore my repositories →
+  </a>
 </p>
 
 ---
 
-<!-- ===================== CONNECT ===================== -->
+<!-- ===================== CONTACT ===================== -->
 
 ## `$ connect --with-dhruv`
 
 <p align="center">
-  <a href="https://dhruvpatel0711.vercel.app">
-    <img src="https://img.shields.io/badge/Website-Portfolio-181717?style=flat-square&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/dhruvpatel0711/">
-    <img src="https://img.shields.io/badge/LinkedIn-Dhruv%20Patel-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:dhruvpatel1107@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Say%20Hello-EA4335?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
+  <a href="https://dhruvpatel0711.vercel.app">Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/dhruvpatel0711/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:dhruvpatel1107@gmail.com">Email</a>
 </p>
 
 <p align="center">
