@@ -1,130 +1,146 @@
 
-# Hey 👋 I'm Dhruv Patel
+<!-- ===================== HERO ===================== -->
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<h1 align="center">Hey, I'm Dhruv Patel 👋</h1>
 
-## 📌 About Me
-
-- 💻 Full-Stack Developer interested in building practical, scalable applications.
-- 🤖 Exploring AI/ML, Retrieval-Augmented Generation (RAG), and Agentic AI.
-- ⚙️ Working with Python, FastAPI, React, JavaScript, and databases to turn ideas into working products.
-- 🧠 Interested in intelligent systems, automation, and making AI genuinely useful.
-- 🚀 Building projects that combine software engineering and AI.
-
-## 📊 GitHub Stats & Trophies
+<h3 align="center">
+  Full-Stack Developer · AI/ML Explorer · Builder
+</h3>
 
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=dhruvpatel0711">
-    <img src="https://www.gitskins.com/api/section/stats?username=dhruvpatel0711&theme=github-dark&mode=dark" alt="GitHub Stats" width="49%" />
+  <a href="https://dhruvpatel0711.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
-  <img src="https://streak-stats.demolab.com/?user=dhruvpatel0711&theme=nightowl&hide_border=true&cache_seconds=86400" alt="GitHub Streak" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=dhruvpatel0711&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=dhruvpatel0711&theme=github-dark&mode=dark" alt="GitHub Activity Graph" />
-</p>
-
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" />
-</p>
-
-> ## Frontend
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" />
-  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" />
-</p>
-
-> ## Backend
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" />
-</p>
-
-> ## Database
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" />
-</p>
-
-> ## AI / ML
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn" width="48" height="48" style="margin: 4px;" />
-</p>
-
-> ## DevOps & Tools
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" />
-</p>
-
-## 🚀 Featured Projects
-
-- **Visual Learning Engine** — An AI-powered learning platform exploring interactive visual explanations, tutoring, and intelligent content generation.
-- **Application Inventory Form** — A full-stack application built with FastAPI, React, and PostgreSQL, featuring authentication and user-specific functionality.
-- **Commit Quality & Fix-Risk Predictor** — A machine learning project focused on identifying potentially risky software commits using engineered commit features.
-
-## 🔗 Connect with Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/dhruvpatel0711/" target="_blank">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;" />
-  </a>
-  <a href="https://dhruvpatel0711.vercel.app" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/vercel/vercel-icon.svg" alt="Portfolio" width="40" height="40" style="margin: 0 8px;" />
+  <a href="https://www.linkedin.com/in/dhruvpatel0711/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:dhruvpatel1107@gmail.com">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Email" width="40" height="40" style="margin: 0 8px;" />
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://dhruvpatel0711.vercel.app">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/dhruvpatel0711/">LinkedIn</a> ·
-  <a href="mailto:dhruvpatel1107@gmail.com">Email</a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+things+that+solve+real+problems;Exploring+AI%2C+RAG+%26+Agentic+Systems;Turning+ideas+into+working+software" alt="Typing SVG" />
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=dhruvpatel0711&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=dhruvpatel0711&theme=github-dark&mode=dark" />
-  <img alt="GitHub Activity" src="https://www.gitskins.com/api/section/heatmap?username=dhruvpatel0711&theme=github-dark&mode=dark" />
-</picture>
+---
 
-<div align="center">
-  <!---->
-</div>
+<!-- ===================== INTRODUCTION ===================== -->
+
+## `$ whoami`
+
+I'm a developer who enjoys understanding how things work and turning ideas into functional software.
+
+My journey started with web development and gradually expanded into backend engineering, machine learning, and AI-powered applications.
+
+I'm particularly interested in the intersection of **software engineering and artificial intelligence** — building systems that don't just work, but solve meaningful problems.
+
+- 🔭 Currently exploring **RAG, Agentic AI and intelligent applications**.
+- 💻 Building with **Python, FastAPI, React and JavaScript**.
+- 🧠 Learning through experimentation, implementation and real-world projects.
+- ⚡ Interested in automation, developer tools and practical AI applications.
+
+---
+
+<!-- ===================== TECH STACK ===================== -->
+
+## `$ tech-stack`
+
+### Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,java,cpp" />
+</p>
+
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap,vite" />
+</p>
+
+### Backend & Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,mongodb,mysql,sqlite,redis" />
+</p>
+
+### AI / Machine Learning
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow,pytorch" />
+</p>
+
+### Tools & Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma,vscode,linux" />
+</p>
+
+---
+
+<!-- ===================== PROJECTS ===================== -->
+
+## `$ ls ./projects`
+
+### 01. Visual Learning Engine
+
+An AI-powered learning platform exploring interactive explanations, visual learning experiences and intelligent tutoring.
+
+**Focus:** Agentic AI · RAG · FastAPI · React · Interactive Learning
+
+### 02. Application Inventory Form
+
+A full-stack application focused on structured inventory management, authentication and backend API development.
+
+**Focus:** FastAPI · React · PostgreSQL · SQLAlchemy · JWT Authentication
+
+### 03. Commit Quality & Fix-Risk Predictor
+
+A machine learning project that explores identifying potentially risky software commits through engineered commit features.
+
+**Focus:** Python · Machine Learning · Scikit-learn · Classification
+
+---
+
+<!-- ===================== GITHUB ACTIVITY ===================== -->
+
+## `$ git status`
 
 <p align="center">
-  <sub>Dhruv Patel · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=dhruvpatel0711">GitSkins</a></sub>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dhruvpatel0711&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=dhruvpatel0711&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvpatel0711&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dhruvpatel0711&theme=github-compact&hide_border=true" alt="Contribution Graph" width="100%" />
+</p>
+
+---
+
+<!-- ===================== CONNECT ===================== -->
+
+## `$ connect --with-dhruv`
+
+<p align="center">
+  <a href="https://dhruvpatel0711.vercel.app">
+    <img src="https://img.shields.io/badge/Website-Portfolio-181717?style=flat-square&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/dhruvpatel0711/">
+    <img src="https://img.shields.io/badge/LinkedIn-Dhruv%20Patel-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:dhruvpatel1107@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Say%20Hello-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <i>"Build. Break. Understand. Improve. Repeat."</i>
+</p>
+
+<p align="center">
+  <sub>Designed and built with curiosity · Dhruv Patel</sub>
 </p>
