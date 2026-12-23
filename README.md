@@ -4,7 +4,7 @@
 <h1 align="center">Hey, I'm Dhruv Patel 👋</h1>
 
 <h3 align="center">
-  Full-Stack Developer · AI/ML Explorer · Problem Solver
+  · AI/ML Engineer ·
 </h3>
 
 <p align="center">
